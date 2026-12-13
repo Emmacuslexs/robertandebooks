@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Read reviews from authors who worked with R&E Books on editing and book cover design.">
+  <meta name="theme-color" content="#102e27">
+  <title>Author Reviews | R&amp;E Books</title>
+  <style>
+    :root {
+      --green:#102e27;
+      --ink:#192b25;
+      --muted:#53655c;
+      --paper:#f7f5ef;
+      --line:#d9ded4;
+      --gold:#d7ae79;
+      --rust:#87522e;
+      --serif:Georgia,'Times New Roman',serif;
+      --sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 var(--sans); }
+    h1,h2,h3,p { margin:0; }
+    h1,h2,h3 { font-family:var(--serif); font-weight:500; line-height:1.12; }
+    h1 { font-size:clamp(2.5rem,5vw,4.4rem); letter-spacing:-.04em; }
+    h2 { font-size:clamp(1.55rem,3vw,2.15rem); }
+    a { color:inherit; }
+    a:focus-visible { outline:3px solid #b47736; outline-offset:4px; }
+    .container { width:min(1160px,calc(100% - 48px)); margin-inline:auto; }
+    .skip { position:absolute; left:12px; top:-100px; z-index:99; background:white; padding:12px; }
+    .skip:focus { top:12px; }
+    .site { background:var(--paper); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
+    .header { display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:76px; padding-block:12px; }
+    .brand { font:600 1.65rem/1.1 var(--serif); text-decoration:none; white-space:nowrap; }
+    .brand i { color:var(--rust); }
+    nav { display:flex; align-items:center; gap:23px; flex-wrap:wrap; }
+    nav a { text-decoration:none; font-size:.9rem; }
+    nav a:hover { text-decoration:underline; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; border:1px solid var(--green); padding:12px 22px; border-radius:5px; background:var(--green); color:white; text-decoration:none; font:600 .95rem/1.3 var(--sans); }
+    .btn:hover { background:#245144; }
+    .btn.alt { background:transparent; color:var(--green); }
+    .btn.alt:hover { background:#e1e9df; }
+    .hero { padding:76px 0 58px; background:radial-gradient(ellipse at 75% 40%,#e5e9dc,transparent 60%),var(--paper); }
+    .hero-copy { max-width:760px; }
+    .eyebrow { font-size:.75rem; font-weight:750; letter-spacing:.17em; text-transform:uppercase; color:var(--rust); margin-bottom:16px; }
+    .lead { font-size:1.12rem; color:var(--muted); max-width:38em; margin-top:20px; }
+    .summary { display:flex; align-items:center; gap:14px; margin-top:28px; }
+    .summary .stars { color:#b47736; font-size:1.3rem; letter-spacing:.08em; }
+    .summary strong { display:block; }
+    .summary span { color:var(--muted); font-size:.9rem; }
+    .reviews { padding:58px 0 84px; }
+    .review-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+    .review { background:white; border:1px solid var(--line); border-radius:10px; padding:28px; box-shadow:0 10px 30px #102e2709; }
+    .review-top { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; margin-bottom:16px; }
+    .review h2 { font-size:1.25rem; }
+    .stars { color:#b47736; letter-spacing:.08em; white-space:nowrap; }
+    .review p { color:var(--muted); }
+    .cta { background:var(--green); color:white; padding:58px 0; }
+    .cta-grid { display:flex; justify-content:space-between; align-items:center; gap:32px; }
+    .cta p { color:#d2ded4; margin-top:10px; }
+    .cta .btn { background:var(--gold); color:var(--green); border-color:var(--gold); }
+    footer { background:#0a211b; color:#bdcfc3; padding:26px 0; font-size:.88rem; }
+    .foot { display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+    footer a { color:white; overflow-wrap:anywhere; }
+    @media (max-width:760px) {
+      .container { width:calc(100% - 32px); }
+      .header { align-items:flex-start; flex-direction:column; gap:10px; }
+      nav { gap:12px; justify-content:space-between; width:100%; }
+      nav a { font-size:.83rem; }
+      .hero { padding:54px 0 42px; }
+      .reviews { padding:42px 0 64px; }
+      .review-grid { grid-template-columns:1fr; }
+      .cta-grid { align-items:flex-start; flex-direction:column; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="container header">
+      <a class="brand" href="index.html" aria-label="R and E Books home">R<i>&amp;</i>E Books</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#portfolio">Covers</a>
+        <a href="index.html#process">Process</a>
+        <a href="reviews.html" aria-current="page">Reviews</a>
+        <a class="btn" href="index.html#contact">Request a quote</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-copy">
+        <p class="eyebrow">Author reviews</p>
+        <h1>What authors say about working with R&amp;E Books</h1>
+        <p class="lead">Authors trust us with the details that matter: thoughtful editing, creative cover design, clear communication, and a finished book they are proud to share.</p>
+        <div class="summary" aria-label="Five out of five stars">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <div><strong>5 out of 5</strong><span>From 10 author reviews</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="reviews" aria-label="Client reviews">
+      <div class="container review-grid">
+        <article class="review">
+          <div class="review-top"><h2>Emmanuel Flynn</h2><span class="stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+          <p>From manuscript editing to the final cover design, everything was handled with exceptional professionalism. The cover perfectly captured the essence of my story, and the editing brought out the best in my writing.</p>
+        </article>
+        <article class="review">
+          <div class="review-top"><h2>Elodie Laurant</h2><span class="stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+          <p>I absolutely loved my book cover! It was elegant, visually captivating, and exactly what I envisioned. The editing was equally impressive, with incredible attention to detail.</p>
+        </article>
+        <article class="review">
+          <div class="review-top"><h2>Stephen James</h2><span class="stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+          <p>Fantastic experience from start to finish. Both the editing and cover design were delivered to a high standard. I would happily work with them again on my next book.</p>
+        </article>
+        <article class="review">
+          <div class="review-top"><h2>Matthias Keller</h2><span class="stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+          <p>What stood out to me was the ability to understand my creative vision. The manuscript was carefully refined, and the cover design beautifully reflected the themes of my book.</p>
+        </article>
+        <article class="review">
+          <div class="review-top"><h2>Olivia Bennett</h2><span class="stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+          <p>As a first-time author, I wasn't sure what to expect. Seeing my manuscript professionally edited and paired with such a beautiful cover made the entire experience incredibly rewarding.</p>
+        </article>
+        <article class="review">
+          <div class="review-top"><h2>Alexander Hayes</h2><span class="stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+          <p>The cover design alone was worth every penny. Combined with the excellent editing, my book finally looked and read like the professional publication I had always imagined.</p>
+        </article>
+        <article class="review">
+          <div class="review-top"><h2>Isabella Monroe</h2><span class="stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+          <p>I appreciated how my ideas were genuinely listened to throughout the process. The cover was stunning, and the editing improved my manuscript without compromising my personal writing style.</p>
+        </article>
+        <article class="review">
+          <div class="review-top"><h2>Daniel Whitmore</h2><span class="stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+          <p>Excellent communication, creative design, and thorough editing. The entire process was straightforward, and I'm extremely pleased with how my book turned out.</p>
+        </article>
+        <article class="review">
+          <div class="review-top"><h2>Charlotte Beaumont</h2><span class="stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+          <p>Seeing my completed book cover for the first time was such a special moment. The creativity and care that went into both the design and editing truly made a difference.</p>
+        </article>
+        <article class="review">
+          <div class="review-top"><h2>Nathaniel Brooks</h2><span class="stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+          <p>Creative, professional, and highly skilled. The cover gave my book a strong visual identity, while the editing significantly improved its readability and overall quality. Highly recommended.</p>
+        </article>
+      </div>
+    </section>
+    <section class="cta">
+      <div class="container cta-grid">
+        <div><p class="eyebrow">Start your project</p><h2>Ready to bring your book to life?</h2><p>Tell us about your manuscript and the support you need.</p></div>
+        <a class="btn" href="index.html#contact">Request a quote</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container foot">
+      <span>© 2026 R&amp;E Books. All rights reserved.</span>
+      <span><a href="mailto:robwriter96@gmail.com">Contact R&amp;E Books</a></span>
+    </div>
+  </footer>
+</body>
+</html>
